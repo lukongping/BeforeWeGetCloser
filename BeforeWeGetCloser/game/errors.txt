@@ -1,0 +1,9 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "script.rpy", line 557: unterminated string literal
+    "你固定好的灯串比计划中更稳。老秦检查完回路，拍了拍你的肩：“懂规矩的人做事，我放心。”
+
+Ren'Py Version: Ren'Py 8.6.2.26112614
+Mon Nov 30 11:56:49 2026

@@ -1,0 +1,68 @@
+{
+  "seed_count": 60,
+  "average_events": 14.0,
+  "average_unique_events": 12.45,
+  "average_chain_completions": 0.15,
+  "ending_distribution": {
+    "close": 2,
+    "slow": 2,
+    "friends": 0,
+    "space": 0,
+    "solo": 15,
+    "apart": 9,
+    "tang": 7,
+    "zhou": 1,
+    "xu": 9,
+    "work": 0,
+    "festival": 15
+  },
+  "policy_distribution": {
+    "balanced": 15,
+    "self_care": 15,
+    "work_heavy": 15,
+    "social_heavy": 15
+  },
+  "resource_curves": {
+    "energy": [
+      0.68,
+      0.83,
+      0.57,
+      0.5,
+      0.2,
+      0.27,
+      0.2
+    ],
+    "stress": [
+      1.0,
+      0.63,
+      0.92,
+      1.18,
+      1.67,
+      2.03,
+      1.98
+    ],
+    "work": [
+      1.98,
+      2.85,
+      3.17,
+      3.37,
+      3.92,
+      4.02,
+      4.37
+    ],
+    "festival": [
+      0.58,
+      1.32,
+      2.75,
+      3.63,
+      4.13,
+      4.55,
+      4.73
+    ]
+  },
+  "warnings": [
+    "事件密度偏高：主线场景可能被支线挤压。",
+    "周末平均体力偏低：需要检查连续消耗。",
+    "角色事件链完成率偏低：可放宽前置条件或增加链事件权重。"
+  ]
+}

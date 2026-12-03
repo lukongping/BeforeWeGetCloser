@@ -1,0 +1,67 @@
+2026-11-30 04:08:35 UTC
+Windows-10-10.0.19041-SP0
+Ren'Py 8.6.2.26112614
+
+Early init took 152 ms
+Loading error handling took 44 ms
+Loading script took 326 ms
+Loading save slot metadata took 70 ms
+Loading persistent took 0 ms
+Running init code took 98 ms
+Loading analysis data took 5 ms
+Analyze and compile ATL took 2 ms
+Reloading save slot metadata took 37 ms
+Backing up script files to 'C:\\Users\\lu\\AppData\\Roaming/RenPy/backups/game':
+Dump and make backups took 11 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 62 ms
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 553 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 0 ms
+Analyze screens took 19 ms
+Save screen analysis took 22 ms
+Save pyanalysis took 0 ms
+Save bytecode took 49 ms
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-10-10.0.19041-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  0.3.0
+
+[rpytest] [exc] + global
+Running _start took 7 ms
+Interface start took 887 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Requesting OpenGL 3.3.
+Windowed mode.
+Vendor: 'NVIDIA Corporation'
+Renderer: 'NVIDIA GeForce GTX 1650/PCIe/SSE2'
+Version: '4.6.0 NVIDIA 610.47'
+Shading language version: '4.60 NVIDIA'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60.029998779296875, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Emitting shaders as GLSL 330.
+Screen sizes: virtual=(1280, 720) physical=(1280, 720) drawable=(1280, 720)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1280, 720) physical=(1280, 720) drawable=(1280, 720)
+Maximum texture size: 4096x4096
+[rpytest] [exc]   + vertical_slice
+[rpytest] [exc]     - audio_settings_flow
+[rpytest] [exc]     - audio_settings_flow (0.125 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     2 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :    15 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |    14 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     3 |     3 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 2.056 s
+[rpytest] Status: PASSED 
+

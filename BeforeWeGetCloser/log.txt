@@ -1,0 +1,130 @@
+2026-11-30 04:40:09 UTC
+Windows-10-10.0.19041-SP0
+Ren'Py 8.6.2.26112614
+
+Early init took 333 ms
+Loading error handling took 80 ms
+Loading script took 691 ms
+Loading save slot metadata took 213 ms
+Loading persistent took 0 ms
+Running init code took 221 ms
+Loading analysis data took 15 ms
+Analyze and compile ATL took 15 ms
+Reloading save slot metadata took 91 ms
+Dump and make backups took 0 ms
+Cleaning cache took 1 ms
+Making clean stores took 0 ms
+Initial gc took 152 ms
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 849 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 31 ms
+Analyze screens took 5 ms
+Save screen analysis took 0 ms
+Save pyanalysis took 0 ms
+Save bytecode took 0 ms
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-10-10.0.19041-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  0.3.0
+
+[rpytest] [exc] + global
+Running _start took 10 ms
+Interface start took 1642 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Requesting OpenGL 3.3.
+Windowed mode.
+Vendor: 'NVIDIA Corporation'
+Renderer: 'NVIDIA GeForce GTX 1650/PCIe/SSE2'
+Version: '4.6.0 NVIDIA 610.47'
+Shading language version: '4.60 NVIDIA'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60.029998779296875, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Emitting shaders as GLSL 330.
+Screen sizes: virtual=(1280, 720) physical=(1280, 720) drawable=(1280, 720)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1280, 720) physical=(1280, 720) drawable=(1280, 720)
+Maximum texture size: 4096x4096
+[rpytest] [exc]   + vertical_slice
+[rpytest] [exc]     - age_gate
+Cleaning stores took 0 ms
+Load screen analysis took 43 ms
+Analyze screens took 1 ms
+Running _start took 0 ms
+[rpytest] [exc]     - age_gate (1.025 s)
+[rpytest] [exc]     - ui_menus
+Cleaning stores took 1 ms
+Load screen analysis took 22 ms
+Analyze screens took 0 ms
+Running _start took 1 ms
+[rpytest] [exc]     - ui_menus (1.911 s)
+[rpytest] [exc]     - creator_chapter_jump
+Cleaning stores took 0 ms
+Load screen analysis took 33 ms
+Analyze screens took 0 ms
+Running _start took 2 ms
+[rpytest] [exc]     - creator_chapter_jump (1.303 s)
+[rpytest] [exc]     - close_route
+Cleaning stores took 1 ms
+Load screen analysis took 17 ms
+Analyze screens took 0 ms
+Running _start took 3 ms
+[rpytest] [exc]     - close_route (4.658 s)
+[rpytest] [exc]     - friends_route
+Cleaning stores took 1 ms
+Load screen analysis took 34 ms
+Analyze screens took 1 ms
+Running _start took 1 ms
+[rpytest] [exc]     - friends_route (1.166 s)
+[rpytest] [exc]     - solo_route
+Cleaning stores took 0 ms
+Load screen analysis took 24 ms
+Analyze screens took 0 ms
+Running _start took 1 ms
+[rpytest] [exc]     - solo_route (1.169 s)
+[rpytest] [exc]     - world_map_generation
+[rpytest] [exc]     - world_map_generation (0.079 s)
+[rpytest] [exc]     - random_event_rules
+[rpytest] [exc]     - random_event_rules (0.049 s)
+[rpytest] [exc]     - map_presentation_rules
+[rpytest] [exc]     - map_presentation_rules (0.034 s)
+[rpytest] [exc]     - clue_narrative_linkage
+[rpytest] [exc]     - clue_narrative_linkage (0.030 s)
+[rpytest] [exc]     - event_chain_rules
+[rpytest] [exc]     - event_chain_rules (0.046 s)
+[rpytest] [exc]     - world_map_ui
+Cleaning stores took 0 ms
+Load screen analysis took 33 ms
+Analyze screens took 0 ms
+Running _start took 1 ms
+[rpytest] [exc]     - world_map_ui (1.604 s)
+[rpytest] [exc]     - world_exploration_flow
+Cleaning stores took 1 ms
+Load screen analysis took 29 ms
+Analyze screens took 0 ms
+Running _start took 1 ms
+[rpytest] [exc]     - world_exploration_flow (1.592 s)
+[rpytest] [exc]     - balance_simulation
+[rpytest] [exc]     - balance_simulation (0.231 s)
+[rpytest] [exc]     - balance_report_ui
+[rpytest] [exc]     - balance_report_ui (1.354 s)
+[rpytest] [exc]     - audio_settings_flow
+[rpytest] [exc]     - audio_settings_flow (0.155 s)
+[rpytest] [exc]     - story_workshop_flow
+[rpytest] [exc]     - story_workshop_flow (0.419 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     2 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :    17 |    17 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    60 |    60 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 20.527 s
+[rpytest] Status: PASSED 
+
